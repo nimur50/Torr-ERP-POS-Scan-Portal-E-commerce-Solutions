@@ -2,7 +2,7 @@
 
 Torr is an e-commerce business selling garments and footwear. This repository presents its ERP and related projects, which connect online sales, point of sale and back-office operations.
 
-![Torr overview](images/torr-1.jpg)
+![Torr overview](torr-1.jpg)
 
 ## Projects
 
